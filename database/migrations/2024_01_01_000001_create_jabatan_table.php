@@ -1,0 +1,30 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Buat tabel jabatan.
+     * Menyimpan data jabatan beserta gaji pokok masing-masing jabatan.
+     */
+    public function up(): void
+    {
+        Schema::create('jabatan', function (Blueprint $table) {
+            $table->id();
+            $table->string('nama_jabatan', 100);
+            $table->decimal('gaji_pokok', 15, 2);
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Hapus tabel jabatan.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('jabatan');
+    }
+};

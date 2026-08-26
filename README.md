@@ -1,66 +1,125 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Sistem Penggajian Modern (Payroll System)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Aplikasi web manajemen penggajian karyawan (*payroll system*) berbasis Dashboard Administrator yang dirancang untuk mempermudah pengelolaan data pegawai, komponen gaji (tunjangan & potongan), proses kalkulasi gaji bulanan, serta pembuatan laporan dan slip gaji.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🚀 Fitur Utama
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Sistem ini terbagi menjadi beberapa modul utama yang dapat diakses melalui sidebar navigation:
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 1. Dashboard Overview
+* **Statistik Realtime**: Menampilkan total pegawai, jenis jabatan, jumlah departemen, serta total gaji yang telah diproses pada bulan berjalan.
+* **Quick Actions**: Navigasi cepat untuk langsung membuat transaksi penggajian baru atau mengelola data pegawai.
 
-## Learning Laravel
+### 2. Kelola Master Data
+* **Data Jabatan**: Pengelolaan daftar jabatan beserta alokasi Gaji Pokok (misal: *Staff Administrasi, Junior Programmer, Senior Programmer, Manager IT*).
+* **Data Departemen**: Pengelolaan divisi/departemen dalam perusahaan (misal: *Keuangan, HRD, Teknologi Informasi*).
+* **Data Pegawai**: Manajemen data karyawan lengkap dengan NIP, Nama, Jabatan, Departemen, dan Status Keaktifan (*Active/Inactive*).
+* **Data Tunjangan**: Pengaturan komponen penambah gaji (misal: *Tunjangan Transportasi, Uang Makan, Tunjangan Istri/Suami*).
+* **Data Potongan**: Pengaturan komponen pengurang gaji (misal: *Pajak PPh 21, BPJS Kesehatan, BPJS Ketenagakerjaan*).
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### 3. Transaksi & Penggajian
+* **Penggajian**: Rekapitulasi transaksi gaji pegawai per periode bulanan secara otomatis.
+* **Cetak Slip Gaji**: Fitur pembuatan dan pencetakan dokumen Slip Gaji individual secara rapi yang merinci total penghasilan dan potongan.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+### 4. Laporan & Filtering
+* **Laporan Penggajian**: Rekapitulasi total pengeluaran gaji bulanan/tahunan berdasarkan kehadiran (hadir, lembur, alpa), akumulasi tunjangan, serta potongan.
+* **Fitur Filter & Cetak**: Filter rekap berdasarkan Bulan dan Tahun serta opsi cetak laporan fisik.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## 📷 Tangkapan Layar Aplikasi (Screenshots)
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+### 1. Dashboard Overview
+<img width="700" height="300" alt="Screenshot 2026-08-26 212300" src="https://github.com/user-attachments/assets/c601e7f8-ad88-4d99-b833-5266d5090b7e" />
 
-### Premium Partners
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+### 2. Kelola Master Data
+| Master Data Jabatan | Master Data Departemen |
+|:---:|:---:|
+| <img width="500" height="300" alt="Screenshot 2026-08-26 212307" src="https://github.com/user-attachments/assets/d65b1e8b-c777-42eb-9c9e-7507897aad26" /> | <img width="500" height="300" alt="Screenshot 2026-08-26 212313" src="https://github.com/user-attachments/assets/9ce56b36-db4d-4150-b8e3-8548eb741e60" />
+ |
 
-## Contributing
+| Master Data Pegawai | Component Tunjangan & Potongan |
+|:---:|:---:|
+| <img width="500" height="300" alt="Screenshot 2026-08-26 212322" src="https://github.com/user-attachments/assets/e803bec0-9c93-42c4-ab67-f732102d6a61" /> |  <img width="500" height="300" alt="Screenshot 2026-08-26 212329" src="https://github.com/user-attachments/assets/7370125b-e275-4a7d-abde-a17c29a04700" /> |
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🛠️ Tech Stack & Persyaratan Sistem
 
-## Code of Conduct
+### Environment Requirements
+* **PHP**: `>= 8.1`
+* **Framework**: `Laravel 10.x`
+* **Authentication**: `Laravel Sanctum 3.2`
+* **HTTP Client**: `Guzzle 7.2`
+* **Database**: MySQL / PostgreSQL
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Developer Tools & Testing
+* **Code Formatting**: `Laravel Pint 1.0`
+* **Testing Framework**: `PHPUnit 10.0`
+* **Mocking & Debugging**: `Mockery 1.4`, `Laravel Ignition 2.0`, `FakerPHP 1.9`
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## ⚙️ Cara Instalasi & Penggunaan (Local Development)
 
-## License
+Ikuti langkah-langkah berikut untuk menjalankan proyek di lingkungan lokal:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 1. Clone Repository
+```bash
+git clone https://github.com/username/payroll-system.git
+cd payroll-system
+```
+
+### 2. Install Dependency
+Jalankan Composer untuk mengunduh seluruh dependensi backend:
+```bash
+composer install
+```
+
+### 3. Setup Environment File
+Salin file `.env.example` menjadi `.env`:
+```bash
+cp .env.example .env
+```
+Buka file `.env` dan sesuaikan konfigurasi koneksi database Anda:
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=payroll_db
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 4. Generate Application Key
+```bash
+php artisan key:generate
+```
+
+### 5. Run Database Migration & Seeder
+Jalankan migrasi tabel beserta data awal (seeder):
+```bash
+php artisan migrate --seed
+```
+
+### 6. Jalankan Local Development Server
+```bash
+php artisan serve
+```
+Aplikasi sekarang dapat diakses melalui peramban web di `http://127.0.0.1:8000`.
+
+---
+
+
+## 🔒 Security & Otorisasi
+
+* **Laravel Sanctum**: Sistem manajemen token & sesi autentikasi yang aman.
+* **Role-Based Access Control (RBAC)**: Proteksi level akses sehingga hanya administrator berwenang yang dapat melakukan manipulasi data master dan transaksi.
+* **Proteksi Bawaan**: Kebijakan pencegahan otomatis terhadap *SQL Injection*, *Cross-Site Scripting (XSS)*, dan *CSRF attacks*.
+
+---
+
+## 📝 Lisensi
+
+Aplikasi ini berlisensi **MIT License**. Bebas dikembangkan lebih lanjut untuk kebutuhan internal perusahaan, bahan uji kompetensi, maupun dokumentasi portofolio.
